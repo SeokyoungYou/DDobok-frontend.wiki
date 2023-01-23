@@ -1,3 +1,5 @@
+
+## Commit Message Convention
 ```
 feat: (feature)
 fix (bug fix)
