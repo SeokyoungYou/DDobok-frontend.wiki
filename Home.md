@@ -1,1 +1,1 @@
-Welcome to the DDobok-frontend wiki!
+DDobok 프로젝트의 프론트엔드 개발 문서입니다.
