@@ -1,5 +1,15 @@
+# Git Branch Strategy
 
-## Commit Message Convention
+- main
+  - develop
+    - feat/
+    - refactor/
+  - hotfix
+
+
+
+
+# Commit Message Convention
 ```
 feat: (feature)
 fix (bug fix)
