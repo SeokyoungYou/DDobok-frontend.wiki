@@ -26,3 +26,8 @@ chore (maintain. changes to the build process or auxiliary tools and libraries s
 [AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
 
 https://nitayneeman.com/posts/understanding-semantic-commit-messages-using-git-and-angular/
+
+
+
+
+merge: squash
