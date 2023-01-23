@@ -4,6 +4,7 @@
   - develop
     - feat/
     - refactor/
+    - readme
   - hotfix
 
 
